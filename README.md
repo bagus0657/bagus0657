@@ -1,26 +1,27 @@
-# Hi, I'm Bagus 👋
+# Halo, saya Bagus 👋
 
-**Network Operations Center (NOC) engineer** — ISP & datacenter operations.
-I bridge the gap between manual CLI typing and automated infrastructure: BGP routing, PPPoE access networks, GPON/OLT, and monitoring that actually tells you what's broken.
+NOC engineer di sebuah ISP. Sehari-hari ngurusin jaringan: BGP, PPPoE, GPON/OLT, sampai monitoring.
 
-## What I work on
+Saya masih banyak belajar dan pengen terus berkembang. Repo-repo di sini isinya tool kecil yang saya bikin sendiri buat bantu kerjaan NOC — kadang karena butuh, kadang karena penasaran. Kodenya mungkin belum sempurna, jadi kalau ada saran atau masukan, saya terbuka banget.
 
-- **Routing & backbone** — BGP multi-homing, transit & peering, prefix filters, RTBH
-- **Access network** — MikroTik RouterOS, PPPoE, queues/CAKE, VLAN metro
-- **GPON** — ZTE & CData OLTs, ONU provisioning, optical budget
-- **Monitoring** — Prometheus + Grafana + SNMP, live topology dashboards, alerting
-- **Automation** — Python (librouteros), Telegram bots for NOC operations
+## Yang lagi saya kerjain
 
-## Selected projects
+- **Routing & backbone** — BGP, transit & peering, filter prefix, RTBH
+- **Jaringan akses** — MikroTik RouterOS, PPPoE, queue/CAKE, VLAN metro
+- **GPON** — OLT ZTE & CData, provisioning ONU, hitung redaman
+- **Monitoring** — Prometheus, Grafana, SNMP, dashboard topologi
+- **Otomasi** — Python (librouteros), bot Telegram buat operasional NOC
 
-| Project | Description |
+## Proyek yang bisa dilihat
+
+| Proyek | Isinya |
 |---|---|
-| [net-topology-dashboard](https://github.com/bagus0657/net-topology-dashboard) | Live network topology dashboard: ping/SNMP/TCP checks, event log, alarm, Grafana shortcuts |
-| [noc-telegram-bot](https://github.com/bagus0657/noc-telegram-bot) | Telegram bot for NOC operations: TCP checks, device list, status |
-| [monitoring stack](https://github.com/bagus0657/net-topology-dashboard/tree/main/monitoring) | Prometheus + SNMP exporter + Grafana — siap `docker compose up -d` |
-| [speedtest-server](https://github.com/bagus0657/speedtest-server) | Self-hosted speedtest page: nginx deploy, Caddy HTTPS, hardening script |
+| [net-topology-dashboard](https://github.com/bagus0657/net-topology-dashboard) | Dashboard topologi live: cek ping/SNMP/TCP, log kejadian, alarm, tautan ke Grafana |
+| [monitoring stack](https://github.com/bagus0657/net-topology-dashboard/tree/main/monitoring) | Prometheus + SNMP exporter + Grafana, tinggal `docker compose up -d` |
+| [noc-telegram-bot](https://github.com/bagus0657/noc-telegram-bot) | Bot Telegram buat NOC: cek port TCP, daftar perangkat, status |
+| [speedtest-server](https://github.com/bagus0657/speedtest-server) | Halaman speedtest sendiri: deploy nginx, HTTPS Caddy, skrip hardening |
 
-## Toolbox
+## Perkakas yang sering dipakai
 
 ![MikroTik](https://img.shields.io/badge/-MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
@@ -30,10 +31,10 @@ I bridge the gap between manual CLI typing and automated infrastructure: BGP rou
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![BGP](https://img.shields.io/badge/-BGP-1f6feb?style=flat-square)
 
-## Contact
+## Kontak
 
 - GitHub: [@bagus0657](https://github.com/bagus0657)
 
 ---
 
-<sub>“Kalau bisa diukur, bisa diperbaiki.” — semua yang saya bangun dimulai dari data.</sub>
+<sub>Masih belajar, masih banyak salah. Kalau ada yang mau dikoreksi, silakan — saya senang kalau bisa belajar dari orang lain.</sub>
