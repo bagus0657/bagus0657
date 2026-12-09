@@ -17,7 +17,7 @@ I bridge the gap between manual CLI typing and automated infrastructure: BGP rou
 |---|---|
 | [net-topology-dashboard](https://github.com/bagus0657/net-topology-dashboard) | Live network topology dashboard: ping/SNMP/TCP checks, event log, alarm, Grafana shortcuts |
 | [noc-telegram-bot](https://github.com/bagus0657/noc-telegram-bot) | Simple Telegram bot for NOC operations: TCP checks, device list, status |
-| Monitoring stack *(private)* | Prometheus + SNMP exporter + Grafana for backbone and access devices |
+| [monitoring stack](https://github.com/bagus0657/net-topology-dashboard/tree/main/monitoring) | Prometheus + SNMP exporter + Grafana — siap `docker compose up -d` |
 
 ## Toolbox
 
