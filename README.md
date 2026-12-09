@@ -17,6 +17,7 @@ I bridge the gap between manual CLI typing and automated infrastructure: BGP rou
 |---|---|
 | [net-topology-dashboard](https://github.com/bagus0657/net-topology-dashboard) | Live network topology dashboard: ping/SNMP/TCP checks, event log, alarm, Grafana shortcuts |
 | [noc-telegram-bot](https://github.com/bagus0657/noc-telegram-bot) | Telegram bot for NOC operations: TCP checks, device list, status |
+| [monitoring stack](https://github.com/bagus0657/net-topology-dashboard/tree/main/monitoring) | Prometheus + SNMP exporter + Grafana — siap `docker compose up -d` |
 | [speedtest-server](https://github.com/bagus0657/speedtest-server) | Self-hosted speedtest page: nginx deploy, Caddy HTTPS, hardening script |
 
 ## Toolbox
